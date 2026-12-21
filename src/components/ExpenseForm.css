@@ -1,0 +1,32 @@
+.expense-form {
+  background: #fff;
+  border-radius: 8px;
+  padding: 1rem 1.25rem;
+  margin-bottom: 1rem;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 0.5rem;
+}
+.expense-form input,
+.expense-form select,
+.expense-form button {
+  font: inherit;
+  padding: 0.5rem 0.6rem;
+  border: 1px solid #d0d7de;
+  border-radius: 6px;
+}
+
+.expense-form__actions { grid-column: 1 / -1; display: flex; gap: 0.5rem; }
+
+.expense-form__submit {
+  flex: 1;
+  background: #1f883d;
+  border-color: #1f883d !important;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+.expense-form__submit:hover { background: #1a7f37; }
+
+.expense-form__cancel { background: #fff; cursor: pointer; }
+.expense-form__cancel:hover { background: #f6f8fa; }

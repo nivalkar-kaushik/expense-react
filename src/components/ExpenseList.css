@@ -1,0 +1,15 @@
+.expense-list { list-style: none; padding: 0; display: grid; gap: 0.5rem; }
+
+.empty {
+  background: #fff;
+  border-radius: 8px;
+  padding: 1.5rem;
+  text-align: center;
+  color: #656d76;
+}
+
+/* The row being edited: show the form with a blue outline. */
+.expense-list__editing .expense-form {
+  margin-bottom: 0;
+  box-shadow: 0 0 0 2px #0969da;
+}

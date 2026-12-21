@@ -1,0 +1,11 @@
+.total {
+  background: #fff;
+  border-radius: 8px;
+  padding: 1rem 1.25rem;
+  margin-bottom: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 600;
+}
+.total__count { font-size: 0.85rem; font-weight: 400; color: #656d76; margin-top: 0.2rem; }
